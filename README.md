@@ -1,9 +1,9 @@
 # Game Creator Directory
 
-25,000 gaming creator and reviewer profiles with public contact sources, three linked game coverage examples, 30-day activity checks, genre evidence, indie/AAA focus filters and browser-local shortlists.
+31,097 gaming creator and reviewer profiles with public contact sources, three linked game coverage examples, 30-day activity checks, genre evidence, indie/AAA focus filters and browser-local shortlists.
 
 Research snapshot: 1 December 2026. Fifteen broad genres each have at least 500 creator coverage matches; creators may match several genres and these are not all specialists. Unknown is retained when evidence is insufficient. No outreach was sent.
 
-The page filters the entire directory locally. Click a country on the world map to filter the list while preserving the other filters. Click any data-column heading to sort the full result set in either direction. Full profile evidence is loaded on demand; CSV export loads every required profile before creating the file.
+Click the country map or sortable table headers to explore the results. The page filters the entire directory locally. Full profile evidence is loaded on demand; CSV export loads every required profile before creating the file.
 
-Map geometry: [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), public domain. Small-place markers enlarge click targets and do not represent boundaries.
+Map geometry: Natural Earth, public domain. Discovery sources include YouNiverse (Ribeiro and West, 2021), CC BY 4.0, https://doi.org/10.5281/zenodo.4650046; and mrfakename/twitch_streamers, publisher-declared MIT, https://huggingface.co/datasets/mrfakename/twitch_streamers. Additional gaming-channel discovery: https://github.com/chen-zhitao/Youtube-Channels-Dataset (historical channel IDs only; no dataset license asserted). Historical datasets provide leads only; current fields and coverage require separate public evidence.
