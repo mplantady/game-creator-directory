@@ -1,5 +1,5 @@
 # Game Creator Directory
 
-A searchable directory of 5,000 gaming creators and reviewers, with public professional contact sources, three linked game coverage examples, filters and browser-local shortlists.
+10,000 gaming creator and reviewer profiles with public contact sources, three linked game coverage examples, 30-day activity checks, genre evidence, indie/AAA focus filters and browser-local shortlists.
 
-Research snapshot: 1 December 2026. Counts and source limitations are included in every profile and in “About the data”. Includes a 30-day public activity audit with active, no recent activity found and unclear statuses, dated evidence and source links. No guessed contact emails or inferred AI stances.
+Research snapshot: 1 December 2026. Fifteen broad genres each have at least 500 creator coverage matches; this is not a claim of 500 specialists per genre. Coverage focus is estimated from recent public uploads or an explicit profile statement, with Unknown retained when evidence is insufficient. Emails and source limitations are labeled per profile. No outreach was sent.
