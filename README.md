@@ -1,8 +1,8 @@
-# Marketing exploration
+# Marketing Contact
 
 31,089 gaming creator and reviewer profiles with public contact sources, three linked game coverage examples, 30-day activity checks, genre evidence, indie/AAA focus filters and browser-local shortlists.
 
-Research snapshot: 1 December 2026. Focus evidence reassessed 2 December 2026 against that dated upload sample. The AI Games Success case study tab contains seven sourced indie launch case studies, including six games with developer-confirmed AI authoring and SumbaSurf as a launch comparison with AI attribution still unverified. Compact images link to their sources. Direct link: https://mplantady.github.io/game-creator-directory/?tab=success. Fifteen broad genres each have at least 500 creator coverage matches; creators may match several genres and these are not all specialists. Unknown is retained when evidence is insufficient. No outreach was sent.
+Research snapshot: 1 December 2026. Focus evidence reassessed 2 December 2026 against that dated upload sample. The AI Games Success case study tab contains eight cases with developer-confirmed AI authoring and public launch figures, plus SumbaSurf as a launch comparison with AI attribution still unverified. Compact images link to their sources. Direct link: https://mplantady.github.io/game-creator-directory/?tab=success. Fifteen broad genres each have at least 500 creator coverage matches; creators may match several genres and these are not all specialists. Unknown is retained when evidence is insufficient. No outreach was sent.
 
 Click the country map or sortable table headers to explore the results. The page filters the entire directory locally. Full profile evidence is loaded on demand; CSV export loads every required profile before creating the file.
 
