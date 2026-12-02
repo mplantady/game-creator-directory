@@ -1,6 +1,6 @@
 # Game Creator Directory
 
-31,097 gaming creator and reviewer profiles with public contact sources, three linked game coverage examples, 30-day activity checks, genre evidence, indie/AAA focus filters and browser-local shortlists.
+31,091 gaming creator and reviewer profiles with public contact sources, three linked game coverage examples, 30-day activity checks, genre evidence, indie/AAA focus filters and browser-local shortlists.
 
 Research snapshot: 1 December 2026. Fifteen broad genres each have at least 500 creator coverage matches; creators may match several genres and these are not all specialists. Unknown is retained when evidence is insufficient. No outreach was sent.
 
